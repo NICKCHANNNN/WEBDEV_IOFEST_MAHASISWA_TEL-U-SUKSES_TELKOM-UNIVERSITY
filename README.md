@@ -139,7 +139,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 **Author**
 
-**Ankit Choudhary** - [GitHub](https://github.com/NextAI-Gen) | [LinkedIn](https://www.linkedin.com/in/qurrota-nina-854578222?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+**Ankit Choudhary** - [GitHub](https://github.com/NICKCHANNNN/WEBDEV_IOFEST_MAHASISWA_TEL-U-SUKSES_TELKOM-UNIVERSITY) | [LinkedIn](https://www.linkedin.com/in/qurrota-nina-854578222?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ## 🙏 **Acknowledgments**
 - Flask community for the excellent web framework
