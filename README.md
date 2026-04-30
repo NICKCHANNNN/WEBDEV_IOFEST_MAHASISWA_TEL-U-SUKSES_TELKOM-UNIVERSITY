@@ -70,8 +70,8 @@ An **intelligent AI-powered interview system** that conducts realistic interview
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/NextAI-Gen/ai-interview-platform.git
-   cd ai-interview-platform
+   git clone https://github.com/NICKCHANNNN/WEBDEV_IOFEST_MAHASISWA_TEL-U-SUKSES_TELKOM-UNIVERSITY
+   cd WEBDEV_IOFEST_MAHASISWA_TEL-U-SUKSES_TELKOM-UNIVERSITY
    ```
 
 2. **Create virtual environment (Recommended)**
